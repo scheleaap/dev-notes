@@ -30,3 +30,9 @@ sudo systemctl restart snap.wekan.wekan
    <       - ROOT_URL=http://localhost:3002  #   <=== using only at same laptop/desktop where Wekan is installed
    >       - ROOT_URL=http://localhost  #   <=== using only at same laptop/desktop where Wekan is installed
    ```
+   and:
+   ```
+   - OAUTH2_ENABLED=false
+   - OIDC_REDIRECTION_ENABLED=false
+   ```
+1. After registering the first user, **disable self-registration**.
