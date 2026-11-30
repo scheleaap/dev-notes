@@ -180,7 +180,7 @@
     <RunInTerminalCloseParams>-e sh -c '{command}'</RunInTerminalCloseParams>
     <JustRunTerminal>x-terminal-emulator</JustRunTerminal>
     <JustRunTermParams>--working-directory=</JustRunTermParams>
-    <OnlyOneAppInstance>False</OnlyOneAppInstance>
+    <OnlyOneAppInstance>True</OnlyOneAppInstance>
     <LynxLike>True</LynxLike>
     <FileSizeFormat>0</FileSizeFormat>
     <OperationSizeFormat>0</OperationSizeFormat>
@@ -252,14 +252,14 @@
       <Quality>0</Quality>
     </Main>
     <Editor>
-      <Name>DejaVu Sans Mono</Name>
-      <Size>14</Size>
+      <Name>Ubuntu Mono</Name>
+      <Size>10</Size>
       <Style>0</Style>
       <Quality>0</Quality>
     </Editor>
     <Viewer>
-      <Name>DejaVu Sans Mono</Name>
-      <Size>14</Size>
+      <Name>Ubuntu Mono</Name>
+      <Size>10</Size>
       <Style>0</Style>
       <Quality>0</Quality>
     </Viewer>
@@ -270,14 +270,14 @@
       <Quality>0</Quality>
     </ViewerBook>
     <Log>
-      <Name>DejaVu Sans Mono</Name>
-      <Size>12</Size>
+      <Name>Ubuntu Mono</Name>
+      <Size>10</Size>
       <Style>0</Style>
       <Quality>0</Quality>
     </Log>
     <Console>
-      <Name>DejaVu Sans Mono</Name>
-      <Size>12</Size>
+      <Name>Ubuntu Mono</Name>
+      <Size>10</Size>
       <Style>0</Style>
       <Quality>0</Quality>
     </Console>
@@ -485,7 +485,7 @@
     <FileName>%DC_CONFIG_PATH%/doublecmd.log</FileName>
     <Options>1023</Options>
   </Log>
-  <Configuration Save="True" SortOrder="1" TreeType="0">
+  <Configuration Save="True" SortOrder="0" TreeType="0">
     <FolderTabs Save="True"/>
   </Configuration>
   <History>
