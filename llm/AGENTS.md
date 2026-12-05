@@ -24,9 +24,9 @@
 
 *Flagging.* You may (and should) flag things that you think are relevant. However, everything you want to flag must fit within 80 characters. The user prefers one line of comma-separated items.
 
-## Drafting messages
+## Drafting, reviewing and translating messages
 
-See [Drafting messages](./drafting-messages.md)
+See [Writing messages](./writing-messages.md)
 
 ## Documenting decisions
 
