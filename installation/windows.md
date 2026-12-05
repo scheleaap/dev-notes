@@ -1,5 +1,14 @@
 # Windows
 
+## WinPodX
+
+```sh
+sudo apt install freerdp-x11 libfreerdp-client3-3  python3-tomli python3-pyside6.qtwidgets python3-pyside6.qtsvg
+version=$(curl -Ls https://api.github.com/repos/kernalix7/winpodx/releases/latest | jq ".tag_name" --raw-output | cut -c2-)
+wget -q "https://github.com/kernalix7/winpodx/releases/download/v${version}/winpodx_${version}_all_ubuntu2604.deb" -O /tmp/winpodx-${version}.deb \
+&& sudo dpkg --install /tmp/winpodx-${version}.deb
+```
+
 ## WinApps
 
 Installation:

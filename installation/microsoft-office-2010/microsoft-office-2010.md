@@ -1,4 +1,6 @@
-## Microsoft Office 2010
+# Microsoft Office 2010
+
+## PlayOnLinux
 
 1. `sudo apt install playonlinux winbind ttf-mscorefonts-installer`
 2. Install it though PlayOnLinux (including Gecko and wine-mono) from DVD (!)
@@ -16,3 +18,9 @@ done
 ln -s ~/dev/dev-notes/installation/microsoft-office-2010/wine-application-excel-2010.desktop ~/Desktop/Microsoft\ Excel\ 2010.desktop
 ln -s ~/dev/dev-notes/installation/microsoft-office-2010/wine-application-word-2010.desktop ~/Desktop/Microsoft\ Word\ 2010.desktop
 ```
+
+Update 2026-10:
+* Install Python 3.12
+* Modify `/usr/share/playonlinux/bash/find_python` to force it to use Python 3.12
+* `sudo apt install libgirepository-2.0-dev libcairo2-dev pkg-config`
+* In Python 3.12: `pip3 install wxPython pyasyncore PyGObject natsort`
