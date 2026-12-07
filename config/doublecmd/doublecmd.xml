@@ -563,7 +563,16 @@
   <IgnoreList Enabled="False">
     <IgnoreListFile>%DC_CONFIG_PATH%/ignorelist.txt</IgnoreListFile>
   </IgnoreList>
-  <DirectoryHotList/>
+  <DirectoryHotList>
+    <HotDir Name="Home" Path="/home/wout"/>
+    <HotDir Name="Geld" Path="/home/wout/Documents/Geld"/>
+    <HotDir Name="Foto&apos;s/Nieuw" Path="/home/wout/Pictures/Foto&apos;s/Nieuw"/>
+    <HotDir Name="dev" Path="/home/wout/dev"/>
+    <HotDir Name="temp" Path="/home/wout/temp"/>
+    <HotDir Name="tmp" Path="/tmp"/>
+    <HotDir Name="w+s" Path="/home/wout/Seafile/w+s"/>
+    <HotDir Name="notes" Path="/home/wout/Seafile/notes"/>
+  </DirectoryHotList>
   <Viewer>
     <PreviewVisible>False</PreviewVisible>
     <ImageStretch>False</ImageStretch>
@@ -920,6 +929,10 @@
       <WfxPlugin Enabled="True">
         <Name>FTP</Name>
         <Path>%commander_path%/plugins/wfx/ftp/ftp.wfx</Path>
+      </WfxPlugin>
+      <WfxPlugin Enabled="False">
+        <Name>Windows Network</Name>
+        <Path>%commander_path%/plugins/wfx/samba/samba.wfx</Path>
       </WfxPlugin>
     </WfxPlugins>
     <WlxPlugins/>
