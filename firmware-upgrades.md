@@ -5,4 +5,9 @@
 3. Run `fwupdmgr update <device id>` to apply an update to a device.
 4. Reboot after every update.
 
+Shortcut:
+```sh
+fwupdmgr refresh --force && fwupdmgr get-updates && fwupdmgr update
+```
+
 See also `fwupdmgr --help`.
