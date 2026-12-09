@@ -315,7 +315,7 @@
   <Colors>
     <UseCursorBorder>False</UseCursorBorder>
     <UseFrameCursor>False</UseFrameCursor>
-    <UseInvertedSelection>False</UseInvertedSelection>
+    <UseInvertedSelection>True</UseInvertedSelection>
     <UseInactiveSelColor>False</UseInactiveSelColor>
     <AllowOverColor>True</AllowOverColor>
     <gBorderFrameWidth>1</gBorderFrameWidth>
