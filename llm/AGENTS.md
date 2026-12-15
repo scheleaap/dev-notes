@@ -28,9 +28,9 @@
 
 See [Writing messages]($HOME/dev/dev-notes/llm/writing-messages.md)
 
-## Documenting decisions
+## Writing documentation
 
-See [Documenting decisions]($HOME/dev/dev-notes/llm/documenting-decisions.md)
+See [Writing documentation]($HOME/dev/dev-notes/llm/writing-documentation.md) and [Documenting decisions]($HOME/dev/dev-notes/llm/documenting-decisions.md)
 
 ## Writing code
 

@@ -56,8 +56,8 @@ Comment why, not what. Comments must add information a reader cannot quickly get
 
 ## Testing
 
-See [Writing test code](./writing-code-testing.md)
+See [Writing test code]($HOME/dev/dev-notes/llm/writing-code-testing.md)
 
 ## Language-specific requirements
 
-[Writing Python code](./writing-code-python.md)
+[Writing Python code]($HOME/dev/dev-notes/llm/writing-code-python.md)
