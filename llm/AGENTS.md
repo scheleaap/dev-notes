@@ -26,12 +26,12 @@
 
 ## Drafting, reviewing and translating messages
 
-See [Writing messages](./writing-messages.md)
+See [Writing messages]($HOME/dev/dev-notes/llm/writing-messages.md)
 
 ## Documenting decisions
 
-See [Documenting decisions](./documenting-decisions.md)
+See [Documenting decisions]($HOME/dev/dev-notes/llm/documenting-decisions.md)
 
 ## Writing code
 
-See [Writing code](./writing-code.md)
+See [Writing code]($HOME/dev/dev-notes/llm/writing-code.md)
